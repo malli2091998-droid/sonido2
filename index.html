@@ -1,0 +1,14 @@
+setcps(1);
+$:s("jazz*26[casio tubularbells:16]")
+.gain(1.2) 
+  .n(8)
+  .pan(sine.range(0,1))
+._punchcard()
+
+  
+
+$: s("bjk(1,2)tubularbells")
+  .jux(rev)
+  .delay(sine.range(0.1, 0.5)) 
+.s("gm_breath_noise")
+._scope()
